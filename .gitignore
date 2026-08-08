@@ -1,0 +1,10 @@
+# lazy.nvim lockfile - optional to track, see note below
+# lazy-lock.json
+
+# Neovim swap/backup files, in case any get created inside this folder
+*.swp
+*.swo
+*~
+
+# OS-specific junk
+.DS_Store
